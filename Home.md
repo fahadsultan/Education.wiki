@@ -4,6 +4,8 @@
 
 * The primary dataset we will be analyzing is called **[IPEDs](https://nces.ed.gov/ipeds/use-the-data)**
 
+* Data download link (for 2020): https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?year=2020
+
 * **[Raw Data](https://furman.box.com/s/7eeyncq0n5sg1yotswcq7yoz7o5lwsej)**
 
 * Other related projects/links of interest:
